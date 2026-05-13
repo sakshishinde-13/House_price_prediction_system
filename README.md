@@ -15,4 +15,4 @@ A machine learning project that predicts house prices based on features like are
 - Evaluates model accuracy
 
 ## 🚀 Run it here
-[Open in Google Colab](paste your colab link here)
+[Open in Google Colab](https://colab.research.google.com/drive/1HixPdDp8UD_hqwig0bG7wL4x32zflJpl?usp=sharing)
